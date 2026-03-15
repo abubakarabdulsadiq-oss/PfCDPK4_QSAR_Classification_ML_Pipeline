@@ -1,0 +1,11 @@
+
+Example:
+
+```yaml
+cff-version: 1.2.0
+title: PfCDPK4 QSAR ML Pipeline
+authors:
+  - family-names: Abdullahi
+    given-names: Abubakar Sadiq
+version: 1.0
+date-released: 2026
